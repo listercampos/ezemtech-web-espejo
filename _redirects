@@ -1,0 +1,65 @@
+# EZEMTECH — reglas de ruta · actualizado 2026-08-09
+#
+# ANTES:  /*  /index.html  200   -> CUALQUIER ruta inexistente devolvia 200 OK.
+#         Google lo indexa como soft 404 y diluye la autoridad del dominio; ademas
+#         era la razon por la que /.well-known/security.txt devolvia HTML.
+# AHORA:  las rutas reales (extraidas del router viewFor() y de INFO_PAGES) devuelven
+#         200 y todo lo demas devuelve un 404 de verdad, sirviendo la misma SPA para
+#         que el visitante vea la pantalla de 'pagina no encontrada' del sitio.
+#
+# Al anadir una ruta nueva al router, anadela tambien aqui y al sitemap.
+
+/                 /index.html   200
+/accesibilidad    /index.html   200
+/agendar          /index.html   200
+/aviso-legal      /index.html   200
+/ayuda            /index.html   200
+/busqueda         /index.html   200
+/calendario       /index.html   200
+/carrito          /index.html   200
+/categorias       /index.html   200
+/checkout         /index.html   200
+/compras          /index.html   200
+/configuracion    /index.html   200
+/confirmacion     /index.html   200
+/contacto         /index.html   200
+/cuenta           /index.html   200
+/devoluciones     /index.html   200
+/envios           /index.html   200
+/facturas         /index.html   200
+/faq              /index.html   200
+/favoritos        /index.html   200
+/garantias        /index.html   200
+/index            /index.html   200
+/inicio           /index.html   200
+/legal            /index.html   200
+/login            /index.html   200
+/nosotros         /index.html   200
+/ofertas          /index.html   200
+/pedido           /index.html   200
+/pedidos          /index.html   200
+/perfil           /index.html   200
+/preguntas-frecuentes /index.html   200
+/privacidad       /index.html   200
+/producto         /index.html   200
+/productos        /index.html   200
+/recuperar        /index.html   200
+/recurso          /index.html   200
+/recursos         /index.html   200
+/registro         /index.html   200
+/resenas          /index.html   200
+/seguimiento      /index.html   200
+/servicio         /index.html   200
+/servicios        /index.html   200
+/soporte          /index.html   200
+/soporte-remoto   /index.html   200
+/terminos         /index.html   200
+/tienda           /index.html   200
+
+# Rutas con parametro dinamico
+/producto/*       /index.html   200
+/servicio/*       /index.html   200
+/recurso/*        /index.html   200
+
+# Cualquier otra cosa: 404 real
+/*                /index.html   404

@@ -1,0 +1,12 @@
+Contact: mailto:security@ezemtech.com
+Contact: https://wa.me/16468422766
+Expires: 2027-08-09T00:00:00.000Z
+Preferred-Languages: es, en
+Canonical: https://ezemtech.com/.well-known/security.txt
+Policy: https://ezemtech.com/aviso-legal
+
+# EZEMTECH LLC - New Jersey, USA
+# Si encuentras un fallo de seguridad, escribenos antes de divulgarlo.
+# Respondemos en un plazo de 5 dias habiles.
+# RFC 9116. Renovar el campo Expires antes de la fecha indicada:
+# un security.txt caducado se considera invalido.

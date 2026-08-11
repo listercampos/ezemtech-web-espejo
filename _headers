@@ -1,0 +1,62 @@
+# EZEMTECH — cabeceras del sitio publico · actualizado 2026-08-09
+#
+# CAMBIOS RESPECTO A LA VERSION ANTERIOR:
+#  1. CSP: fuera 'unsafe-eval'  (verificado: 0 usos de eval() y new Function() en app.js)
+#  2. CSP: fuera fonts.googleapis.com y fonts.gstatic.com — Inter ya se sirve del propio dominio
+#  3. CSP: fuera cloudflareinsights.com — el token de analitica estaba vacio
+#  4. CSP: DENTRO www.youtube-nocookie.com — los videos de servicios estaban siendo
+#     BLOQUEADOS por la propia CSP; el codigo los incrusta pero frame-src no lo permitia
+#  5. CSP: anadidos form-action 'self' y media-src 'self'
+#  6. Permissions-Policy ampliada (usb, serial, midi, browsing-topics)
+#
+# AVISO SOBRE HSTS: este archivo YA pedia max-age=31536000, pero la respuesta real
+# de ezemtech.com llega con max-age=0. Cloudflare lo esta sobrescribiendo desde el
+# panel. Hay que activarlo en: Cloudflare > SSL/TLS > Edge Certificates > HSTS.
+# Mientras siga en 0, la cabecera de aqui no tiene efecto.
+
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), midi=(), browsing-topics=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com https://apis.google.com https://*.gstatic.com https://connect.facebook.net https://*.facebook.net https://translate.google.com https://translate.googleapis.com https://www.google.com; style-src 'self' 'unsafe-inline' https://www.gstatic.com https://translate.googleapis.com; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://ezemtech.us https://translate.googleapis.com https://accounts.google.com https://graph.facebook.com; frame-src 'self' https://accounts.google.com https://content.googleapis.com https://translate.google.com https://www.google.com https://www.facebook.com https://web.facebook.com https://staticxx.facebook.net https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+/
+  Cache-Control: no-cache, must-revalidate
+
+/index.html
+  Cache-Control: no-cache, must-revalidate
+
+/service-worker.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/manifest.json
+  Cache-Control: no-cache, must-revalidate
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/images/*
+  Cache-Control: public, max-age=86400
+
+/icons/*
+  Cache-Control: public, max-age=86400
+
+/data/*
+  Cache-Control: public, max-age=300, must-revalidate
+
+/.well-known/security.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8

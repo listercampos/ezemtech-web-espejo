@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios y Recursos — EZEMTECH LLC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    :root{--blue:#1d4ed8;--cyan:#22d3ee;--ink:#0b1120;--mut:#475569;--bg:#f1f5f9;--card:#fff;--line:#e2e8f0;--shadow:0 8px 30px rgba(0,0,0,0.06);--radius:16px;--transition:0.2s ease}
+    body{font-family:"Inter",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+    header{position:sticky;top:0;background:rgba(255,255,255,0.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}
+    .nav{display:flex;align-items:center;gap:16px;height:64px}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}
+    .logo .ez{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+    .logo b span{color:var(--blue)}
+    .nav .sp{margin-left:auto}
+    .erp{font-size:13px;background:var(--ink);color:#fff;padding:8px 16px;border-radius:10px;font-weight:700;transition:background var(--transition)}
+    .erp:hover{background:#1e293b}
+    .hero{background:linear-gradient(150deg,#eff6ff,#f8fafc);padding:52px 0}
+    h1{font-size:36px;font-weight:800;letter-spacing:-.5px}
+    h2{font-size:26px;font-weight:700;margin:0 0 8px}
+    section{padding:40px 0}
+    .lead{color:var(--mut);max-width:700px;margin:10px 0 18px;font-size:17px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:box-shadow var(--transition),transform .15s}
+    .card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+    .grid{display:grid;gap:20px;grid-template-columns:1fr 1fr 1fr}
+    .g2{grid-template-columns:1fr 1fr}
+    .price{font-weight:800;color:var(--blue);margin-top:10px;font-size:18px}
+    .tag{display:inline-block;background:#dbeafe;color:var(--blue);font-weight:700;font-size:12px;padding:4px 12px;border-radius:30px}
+    .btn{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;padding:12px 24px;border-radius:12px;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:background var(--transition),transform .1s;margin-top:12px}
+    .btn:hover{background:#1e40af;transform:translateY(-1px)}
+    .btn.wa{background:#22c55e}.btn.wa:hover{background:#16a34a}
+    .footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 28px;color:var(--ink)}
+    .footer .ftc{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px}
+    .footer .ftc a{color:#334155;transition:color var(--transition)}
+    .footer .ftc a:hover{color:var(--blue)}
+    .footer .ftc p{margin:6px 0;font-size:14px}
+    .footer .ftc h4{font-size:15px;margin-bottom:10px;font-weight:700}
+    .footer .brand{display:flex;align-items:center;gap:10px;font-weight:800;margin-bottom:14px}
+    .footer .brand .ez{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+    .footer .social{display:flex;gap:16px;margin-top:14px;font-size:14px}
+    .footer .copy{border-top:1px solid var(--line);margin-top:28px;padding-top:18px;text-align:center;color:var(--mut);font-size:13px}
+    @media(max-width:760px){.grid,.g2{grid-template-columns:1fr}h1{font-size:28px}.footer .ftc{grid-template-columns:1fr 1fr}}
+    @media(max-width:460px){.footer .ftc{grid-template-columns:1fr}}
+  
+    /* nav completo (menú principal en todas las páginas) */
+    .burger{display:none;margin-left:auto;font-size:28px;background:0;border:0;cursor:pointer;color:var(--ink)}
+    .links{display:flex;gap:24px;margin-left:auto;align-items:center}
+    .links a{color:var(--mut);font-weight:600;font-size:14px}
+    .links a:hover{color:var(--blue)}
+    .links .erp{background:var(--ink);color:#fff;padding:8px 16px;border-radius:10px;font-size:13px;font-weight:700}
+    @media (max-width:860px){
+      .burger{display:block}
+      .links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:16px 24px;border-bottom:1px solid var(--line);gap:14px;align-items:stretch;box-shadow:0 12px 24px rgba(0,0,0,0.04)}
+      .links.open{display:flex}
+    }
+  
+    /* buscador del sitio + guardas responsive (móvil/tablet) */
+    .busq{position:relative;margin-left:12px}
+    .busq input{width:170px;max-width:40vw;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:13px;background:#f6f8fc;outline:none}
+    .busq input:focus{border-color:var(--blue);background:#fff}
+    .busq-res{display:none;position:absolute;top:42px;right:0;min-width:260px;max-width:90vw;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 40px rgba(0,0,0,.12);z-index:60;overflow:hidden}
+    .busq-res a{display:block;padding:10px 14px;font-size:13px;color:var(--ink);font-weight:600;border-bottom:1px solid var(--line)}
+    .busq-res a:last-child{border-bottom:none}
+    .busq-res a:hover{background:#f3f6fd;color:var(--blue)}
+    .busq-res .cat{font-size:10px;color:var(--mut);text-transform:uppercase;letter-spacing:.5px;display:block}
+    img{max-width:100%;height:auto}
+    @media (max-width:860px){
+      .busq{margin:0;width:100%}
+      .busq input{width:100%;max-width:none}
+      .busq-res{position:static;box-shadow:none;border-radius:8px;margin-top:6px}
+    }
+  
+    /* ===== HEADER estilo tienda: logo + BUSCADOR grande + acciones + fila de píldoras ===== */
+    header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+    .hd2-f1{display:flex;align-items:center;gap:14px;padding:10px 24px;max-width:1280px;margin:0 auto;flex-wrap:wrap}
+    .hd2-f1 .logo{flex-shrink:0}
+    .busq{position:relative;flex:1;min-width:0;margin:0}
+    .busq input{width:100%;max-width:none;padding:12px 46px 12px 18px;border:2px solid var(--blue);border-radius:999px;font-size:15px;background:#fff}
+    .busq::after{content:'🔍';position:absolute;right:16px;top:50%;transform:translateY(-50%);pointer-events:none}
+    .busq-res{top:50px;left:0;right:0}
+    .hd2-acc{display:flex;align-items:center;gap:10px;flex-shrink:0}
+    .hd2-acc .wa{background:#22c55e;color:#fff;padding:9px 14px;border-radius:999px;font-size:13px;font-weight:700}
+    .hd2-acc .erp{background:var(--ink);color:#fff;padding:9px 16px;border-radius:999px;font-size:13px;font-weight:700}
+    .hd2-f2{display:flex;gap:8px;overflow-x:auto;padding:8px 24px 12px;max-width:1280px;margin:0 auto;scrollbar-width:none;justify-content:center}
+    .hd2-f2::-webkit-scrollbar{display:none}
+    .hd2-f2 a{white-space:nowrap;padding:8px 16px;border-radius:999px;background:#f2f5fb;font-weight:600;font-size:13px;color:var(--ink);flex-shrink:0}
+    .hd2-f2 a:hover{background:var(--blue);color:#fff}
+    @media (max-width:860px){
+      .hd2-f1{gap:10px;padding:10px 14px}
+      .busq{order:3;flex-basis:100%}
+      .hd2-acc .wa{display:none}
+      .hd2-f2{padding:6px 14px 10px}
+    }
+  
+    /* facelift-2026: estética marketplace WAO */
+    header::after{content:'';display:block;height:3px;background:linear-gradient(90deg,#2563eb,#7c3aed,#ec4899)}
+    .hero h1{background:linear-gradient(92deg,#0f172a 30%,#2563eb 55%,#ec4899 90%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+    .card{border-radius:16px;transition:transform .25s,box-shadow .25s}
+    .card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(37,99,235,.14)}
+    .eyebrow{background:linear-gradient(90deg,#2563eb,#ec4899);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-weight:800}
+    .hd2-f2 a{transition:all .2s}
+    .hd2-f2 a:hover{background:linear-gradient(90deg,#2563eb,#7c3aed);color:#fff;transform:translateY(-1px)}
+    .busq input{box-shadow:0 2px 12px rgba(37,99,235,.10)}
+    .hd2-acc .wa,.hd2-acc .erp{transition:transform .2s,box-shadow .2s}
+    .hd2-acc .wa:hover,.hd2-acc .erp:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+  </style>
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#1d4ed8" />
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="EZEMTECH" />
+  <link rel="canonical" href="https://ezemtech.com/recursos" />
+  <meta name="description" content="Recursos y guías de EZEMTECH: consejos para mantener tu PC rápida, segura y sin virus." />
+  <meta property="og:title" content="Servicios y Recursos — EZEMTECH LLC" />
+  <meta property="og:description" content="Recursos y guías de EZEMTECH: consejos para mantener tu PC rápida, segura y sin virus." />
+  <meta property="og:image" content="https://ezemtech.com/images/og-ezemtech.png" />
+  <meta property="og:url" content="https://ezemtech.com/recursos" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+  <header>
+    <div class="hd2-f1">
+      <a href="/" class="logo"><img src="/images/logo.png" alt="EZEMTECH — Innovación y Tecnología" style="height:36px;width:auto;display:block" /></a>
+      <div class="busq"><input id="busqIn" type="search" placeholder="Busca un servicio o producto en EZEMTECH…" autocomplete="off" aria-label="Buscar en EZEMTECH" /><div class="busq-res" id="busqRes"></div></div>
+      <div class="hd2-acc">
+        <a class="wa" href="https://wa.me/16468422766">💬 WhatsApp</a>
+      </div>
+    </div>
+    <nav class="hd2-f2" id="lk">
+      <a href="/servicios">🔧 Servicios</a>
+      <a href="/tienda">🛒 Tienda</a>
+      <a href="/agendar">📅 Agendar</a>
+      <a href="/soporte">🆘 Soporte</a>
+      <a href="/nosotros">🏢 Nosotros</a>
+      <a href="/contacto">✉️ Contacto</a>
+      <a href="/recursos">💡 Recursos</a>
+    </nav>
+  </header>
+  <section class="hero"><div class="wrap"><h1>Servicios y Recursos</h1><p class="lead">Ofertas vigentes, nuestros servicios técnicos y consejos para cuidar tu tecnología.</p></div></section>
+  <section id="ofertas"><div class="wrap"><h2>Ofertas</h2><p class="lead">Promociones por tiempo limitado. Escríbenos para aprovecharlas.</p><div class="grid"><div class="card"><span class="tag">AHORRA</span><h3 style="margin:10px 0 0">Optimización + Antivirus</h3><p style="color:var(--mut)">Acelera tu PC y refuerza su protección básica.</p><div class="price">$89 <span style="color:#94a3b8;text-decoration:line-through;font-weight:500">$118</span></div></div><div class="card"><span class="tag">HOGAR</span><h3 style="margin:10px 0 0">Mantenimiento preventivo</h3><p style="color:var(--mut)">Revisión completa para evitar fallas.</p><div class="price">Desde $99</div></div><div class="card"><span class="tag">NEGOCIOS</span><h3 style="margin:10px 0 0">Plan de soporte mensual</h3><p style="color:var(--mut)">Atención prioritaria para tu negocio.</p><div class="price">Cotización</div></div></div><a class="btn wa" href="https://wa.me/16468422766?text=Hola%20EZEMTECH,%20quiero%20una%20oferta" target="_blank">💬 Quiero esta oferta</a></div></section>
+  <section id="visitas" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap"><h2>Visitas Técnicas</h2><p class="lead">Vamos a tu hogar o negocio para diagnóstico y reparación presencial.</p><div class="grid g2"><div class="card"><b>🔧 Diagnóstico presencial</b><p style="color:var(--mut)">Revisión completa del equipo en sitio.</p><div class="price">Desde $110</div></div><div class="card"><b>🖨️ Impresoras y redes</b><p style="color:var(--mut)">Instalación y configuración de impresoras, WiFi y red.</p><div class="price">Desde $119</div></div><div class="card"><b>🏢 Equipos de oficina</b><p style="color:var(--mut)">POS, computadoras de oficina y cableado.</p><div class="price">Cotización</div></div><div class="card"><b>🚀 SSD / RAM</b><p style="color:var(--mut)">Mejoras de rendimiento sin comprar equipo nuevo.</p><div class="price">Cotización</div></div></div><a class="btn" href="index.html#agendar">📅 Agendar una visita</a></div></section>
+  <section id="remoto"><div class="wrap"><h2>Servicios Remotos</h2><p class="lead">Resolvemos a distancia, de forma segura, sin que salgas de casa.</p><div class="grid"><div class="card"><b>🖥️ Soporte remoto general</b><p style="color:var(--mut)">Ayuda guiada y conexión segura.</p><div class="price">Desde $39</div></div><div class="card"><b>🛡️ Virus y malware</b><p style="color:var(--mut)">Limpieza y protección básica.</p><div class="price">Desde $59</div></div><div class="card"><b>💿 Instalación de Windows / programas</b><p style="color:var(--mut)">Sistema y herramientas listas para trabajar.</p><div class="price">Desde $149</div></div></div><a class="btn wa" href="https://wa.me/16468422766?text=Hola%20EZEMTECH,%20quiero%20soporte%20remoto" target="_blank">💬 Pedir soporte remoto</a></div></section>
+  <section id="blog" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap"><h2>Blog</h2><p class="lead">Consejos prácticos para cuidar tu tecnología.</p><div class="grid"><div class="card"><b>5 señales de que tu PC necesita mantenimiento</b><p style="color:var(--mut)">Lentitud, ruido, calor… qué significan y qué hacer. <i>(Próximamente)</i></p></div><div class="card"><b>¿SSD o más RAM? Cuál mejora más tu equipo</b><p style="color:var(--mut)">Guía simple para decidir sin gastar de más. <i>(Próximamente)</i></p></div><div class="card"><b>Cómo proteger tus fotos y documentos</b><p style="color:var(--mut)">Buenas prácticas de respaldo y seguridad. <i>(Próximamente)</i></p></div></div></div></section>
+  <footer class="ft2">
+  <style>
+    /* footer-2026: pie de página estilo tienda grande (ref. Almacenes Japón) */
+    .ft2{background:#070b16;color:#cbd5e1;padding:52px 0 0;font-size:14px;line-height:1.7}
+    .ft2 .ft2-w{max-width:1180px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1.4fr;gap:34px}
+    .ft2 h4{color:#fff;font-size:15px;font-weight:800;margin-bottom:14px}
+    .ft2 a{color:#cbd5e1;display:block;margin:8px 0;transition:color .2s}
+    .ft2 a:hover{color:#60a5fa}
+    .ft2 .ft2-logo img{max-width:200px;display:block;margin-bottom:10px}
+    .ft2 .ft2-tag{color:#94a3b8;font-size:13px}
+    .ft2 .ft2-news input{width:100%;padding:12px 14px;border:1px solid #334155;border-radius:12px;background:#0f172a;color:#fff;font-size:14px;outline:none}
+    .ft2 .ft2-news input:focus{border-color:#60a5fa}
+    .ft2 .ft2-news button{margin-top:10px;width:100%;padding:12px;border:0;border-radius:12px;background:linear-gradient(90deg,#2563eb,#7c3aed);color:#fff;font-weight:800;font-size:14px;cursor:pointer}
+    .ft2 .ft2-news button:hover{filter:brightness(1.12)}
+    .ft2 .ft2-soc{display:flex;gap:12px;margin-top:16px}
+    .ft2 .ft2-soc a{width:40px;height:40px;border-radius:50%;background:#1e293b;display:flex;align-items:center;justify-content:center;font-size:18px;margin:0;transition:transform .2s,background .2s}
+    .ft2 .ft2-soc a:hover{background:linear-gradient(135deg,#2563eb,#7c3aed);transform:translateY(-3px)}
+    .ft2 .ft2-copy{border-top:1px solid #1e293b;margin-top:40px;padding:18px 24px;text-align:center;color:#64748b;font-size:12.5px}
+    .wa-float{position:fixed;right:18px;bottom:18px;z-index:90;width:58px;height:58px;border-radius:50%;background:#22c55e;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 10px 26px rgba(34,197,94,.45);transition:transform .2s}
+    .wa-float:hover{transform:scale(1.1)}
+    @media(max-width:900px){.ft2 .ft2-w{grid-template-columns:1fr 1fr;gap:26px}.ft2 .ft2-logo,.ft2 .ft2-news-col{grid-column:1/-1}}
+  </style>
+  <div class="ft2-w">
+    <div class="ft2-logo">
+      <img src="/images/logo.png" alt="EZEMTECH — Innovación y Tecnología" loading="lazy">
+      <div class="ft2-tag">Innovación y Tecnología. Tienda y servicio técnico profesional en New Jersey — remoto en todo EE.&nbsp;UU.</div>
+    </div>
+    <div>
+      <h4>Información</h4>
+      <a href="/nosotros">Nosotros</a>
+      <a href="/nosotros">Trabaja con nosotros</a>
+      <a href="/legal">Términos y condiciones</a>
+      <a href="/legal">Política de devoluciones</a>
+    </div>
+    <div>
+      <h4>Servicio al cliente</h4>
+      <a href="/servicios">Servicio técnico</a>
+      <a href="/agendar">Agendar una visita</a>
+      <a href="/soporte">Centro de soporte</a>
+      <a href="mailto:support@ezemtech.com">support@ezemtech.com</a>
+    </div>
+    <div>
+      <h4>Cómo comprar</h4>
+      <a href="/tienda">Ver la tienda</a>
+      <a href="/soporte">Preguntas frecuentes</a>
+      <a href="https://www.amazon.com/" target="_blank" rel="noopener">Nuestra tienda en Amazon</a>
+      <a href="/recursos">Recursos y guías</a>
+    </div>
+    <div class="ft2-news-col">
+      <h4>Suscríbete al boletín</h4>
+      <div class="ft2-tag" style="margin-bottom:10px">Ofertas y consejos de tecnología, sin spam:</div>
+      <form class="ft2-news" onsubmit="var e=this.em.value.trim();if(e){location.href='mailto:hello@ezemtech.com?subject=Suscripcion%20al%20boletin%20EZEMTECH&body='+encodeURIComponent('Quiero suscribirme al boletín: '+e)}return false">
+        <input name="em" type="email" placeholder="Ingresar email" required>
+        <button type="submit">📧 Suscribirme</button>
+      </form>
+      <h4 style="margin-top:22px">Nuestras redes sociales</h4>
+      <div class="ft2-soc">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok">🎵</a>
+      </div>
+    </div>
+  </div>
+  <div class="ft2-copy">© 2026 EZEMTECH LLC · New Jersey, EE. UU. · <a href="/legal" style="display:inline">Políticas</a> · Hecho con ❤️ y tecnología propia</div>
+  <a class="wa-float" href="https://wa.me/16468422766" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+</footer>
+  <script>if("serviceWorker"in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/service-worker.js").catch(function(){})})}</script>
+
+  <script>/* buscador del sitio (local, sin servidor) */
+  (function(){
+    var BASE = [
+      {t:'Inicio', c:'Página', u:'/'},
+      {t:'Nosotros — quiénes somos', c:'Página', u:'/nosotros'},
+      {t:'Centro de Ayuda / Soporte', c:'Página', u:'/soporte'},
+      {t:'Recursos y guías', c:'Página', u:'/recursos'},
+      {t:'Legal y garantías', c:'Página', u:'/legal'},
+      {t:'Servicios técnicos', c:'Sección', u:'/servicios'},
+      {t:'Tienda', c:'Sección', u:'/tienda'},
+      {t:'Agendar un servicio', c:'Sección', u:'/agendar'},
+      {t:'Contacto', c:'Sección', u:'/contacto'},
+      {t:'Soporte remoto', c:'Servicio', u:'/servicios'},
+      {t:'Optimización de PC lenta', c:'Servicio', u:'/servicios'},
+      {t:'Eliminación de virus y malware', c:'Servicio', u:'/servicios'},
+      {t:'Instalación de Windows', c:'Servicio', u:'/servicios'},
+      {t:'Impresoras y redes WiFi', c:'Servicio', u:'/servicios'},
+      {t:'Cámaras de seguridad', c:'Servicio', u:'/servicios'}
+    ];
+    fetch('/data/catalog.json').then(function(r){return r.json()}).then(function(d){
+      (d.products||[]).forEach(function(p){BASE.push({t:p.title,c:'Producto',u:'/tienda'})});
+      (d.services||[]).forEach(function(s){BASE.push({t:s.title||s.service_name,c:'Servicio',u:'/servicios'})});
+    }).catch(function(){});
+    function sinAcentos(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+    var inp = document.getElementById('busqIn'), res = document.getElementById('busqRes');
+    if (!inp) return;
+    function pintar(lista){
+      if (!lista.length){res.style.display='none';return}
+      res.innerHTML = lista.slice(0,7).map(function(i){
+        return '<a href="'+i.u+'"><span class="cat">'+i.c+'</span>'+i.t+'</a>';
+      }).join('');
+      res.style.display='block';
+    }
+    inp.addEventListener('input', function(){
+      var q = sinAcentos(inp.value.trim());
+      if (q.length < 2){res.style.display='none';return}
+      pintar(BASE.filter(function(i){return sinAcentos(i.t).indexOf(q)>=0}));
+    });
+    inp.addEventListener('keydown', function(e){
+      if (e.key==='Enter'){var a=res.querySelector('a'); if(a) location.href=a.getAttribute('href');}
+    });
+    document.addEventListener('click', function(e){
+      if (!e.target.closest('.busq')) res.style.display='none';
+    });
+  })();</script>
+</body>
+</html>

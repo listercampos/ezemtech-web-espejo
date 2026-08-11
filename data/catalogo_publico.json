@@ -1,0 +1,476 @@
+{
+ "generado": "2026-08-09T15:34:16",
+ "total_productos": 9,
+ "total_servicios": 14,
+ "productos": [
+  {
+   "id": 14,
+   "internal_sku": "EZT-ACC-000009",
+   "product_name": "Bocina Bluetooth Portátil EZSound",
+   "brand": "EZSound",
+   "model": "SPK-BT20",
+   "category": "Accesorios",
+   "sale_price": 28.99,
+   "regular_price": null,
+   "stock_quantity": 10,
+   "image_path": "/images/products/catalog/BOCINA-EZ-BLU.png",
+   "warranty_days": 180,
+   "description": "Parlante Bluetooth 5.0 de 20W con graves reforzados, resistencia al agua IPX6, 12 h de batería, manos libres y entrada AUX/microSD. Portátil y resistente.",
+   "color_options": "Azul, Morado, Rojo",
+   "images": [
+    {
+     "id": 87,
+     "product_id": 14,
+     "file_path": "/images/products/catalog/BOCINA-EZ-BLU.png",
+     "sort_order": 0
+    },
+    {
+     "id": 88,
+     "product_id": 14,
+     "file_path": "/images/products/catalog/BOCINA-EZ-MORADO.png",
+     "sort_order": 1
+    },
+    {
+     "id": 89,
+     "product_id": 14,
+     "file_path": "/images/products/catalog/BOCINA-EZ-ROJO.png",
+     "sort_order": 2
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "internal_sku": "EZT-ACC-000012",
+   "product_name": "Cable HDMI 2.1 8K (2m) EZLink",
+   "brand": "EZLink",
+   "model": "HDMI21-2M",
+   "category": "Accesorios",
+   "sale_price": 14.99,
+   "regular_price": null,
+   "stock_quantity": 10,
+   "image_path": "/images/products/catalog/HDMI-EZ-ROSA.png",
+   "warranty_days": 365,
+   "description": "Cable HDMI 2.1 ultra alta velocidad 48Gbps: 8K@60Hz, 4K@120Hz, HDR dinámico, eARC y compatibilidad con consolas. Conectores chapados en oro, 2 metros.",
+   "color_options": "Azul, Rojo, Rosa",
+   "images": [
+    {
+     "id": 96,
+     "product_id": 17,
+     "file_path": "/images/products/catalog/HDMI-EZ-ROSA.png",
+     "sort_order": 0
+    },
+    {
+     "id": 94,
+     "product_id": 17,
+     "file_path": "/images/products/catalog/HDMI-EZ-BLU.png",
+     "sort_order": 1
+    },
+    {
+     "id": 95,
+     "product_id": 17,
+     "file_path": "/images/products/catalog/HDMI-EZ-ROJO.png",
+     "sort_order": 2
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "internal_sku": "EZT-ACC-000005",
+   "product_name": "Headset Gaming 7.1 Surround",
+   "brand": "EZTech",
+   "model": "HS-71",
+   "category": "Accesorios",
+   "sale_price": 34.99,
+   "regular_price": null,
+   "stock_quantity": 10,
+   "image_path": "/images/products/catalog/HEADSET-EZ-BLU.png",
+   "warranty_days": 180,
+   "description": "Audífonos gamer con sonido envolvente 7.1 virtual, micrófono flexible con cancelación de ruido, almohadillas de espuma viscoelástica y control de volumen en línea.",
+   "color_options": "Azul, Rosa, Verde, Rojo",
+   "images": [
+    {
+     "id": 75,
+     "product_id": 10,
+     "file_path": "/images/products/catalog/HEADSET-EZ-BLU.png",
+     "sort_order": 0
+    },
+    {
+     "id": 76,
+     "product_id": 10,
+     "file_path": "/images/products/catalog/HEADSET-EZ-ROSA.png",
+     "sort_order": 1
+    },
+    {
+     "id": 77,
+     "product_id": 10,
+     "file_path": "/images/products/catalog/HEADSET-EZ-VERDE.png",
+     "sort_order": 2
+    },
+    {
+     "id": 78,
+     "product_id": 10,
+     "file_path": "/images/products/catalog/HEADSET-EZ-ROJO.png",
+     "sort_order": 3
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "internal_sku": "EZT-ACC-000007",
+   "product_name": "Hub USB-C 7 en 1 EZLink",
+   "brand": "EZLink",
+   "model": "HUB-7C",
+   "category": "Accesorios",
+   "sale_price": 32.99,
+   "regular_price": null,
+   "stock_quantity": 10,
+   "image_path": "/images/products/catalog/HUB-EZ-BLU.png",
+   "warranty_days": 365,
+   "description": "Adaptador USB-C 7 en 1: HDMI 4K, 2× USB 3.0, USB-C PD 100W, lector SD/microSD y Ethernet. Aluminio, compatible con laptops y tablets USB-C.",
+   "color_options": "Azul, Rojo, Rosa",
+   "images": [
+    {
+     "id": 81,
+     "product_id": 12,
+     "file_path": "/images/products/catalog/HUB-EZ-BLU.png",
+     "sort_order": 0
+    },
+    {
+     "id": 82,
+     "product_id": 12,
+     "file_path": "/images/products/catalog/HUB-EZ-DETALLE.png",
+     "sort_order": 1
+    },
+    {
+     "id": 83,
+     "product_id": 12,
+     "file_path": "/images/products/catalog/HUB-EZ-ROJO.png",
+     "sort_order": 2
+    },
+    {
+     "id": 84,
+     "product_id": 12,
+     "file_path": "/images/products/catalog/HUB-EZ-ROSA.png",
+     "sort_order": 3
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "internal_sku": "EZT-ACC-000010",
+   "product_name": "Micrófono USB Condensador EZSound",
+   "brand": "EZSound",
+   "model": "MIC-U1",
+   "category": "Accesorios",
+   "sale_price": 44.99,
+   "regular_price": null,
+   "stock_quantity": 10,
+   "image_path": "/images/products/catalog/MICRO-EZ-BLU.png",
+   "warranty_days": 365,
+   "description": "Micrófono de condensador USB con patrón cardioide, monitoreo en tiempo real, trípode y filtro anti-pop. Ideal para streaming, podcast y videollamadas.",
+   "color_options": "Azul, Rosa, Blanco, Negro",
+   "images": [
+    {
+     "id": 90,
+     "product_id": 15,
+     "file_path": "/images/products/catalog/MICRO-EZ-BLU.png",
+     "sort_order": 0
+    },
+    {
+     "id": 91,
+     "product_id": 15,
+     "file_path": "/images/products/catalog/MICRO-EZ-ROSA.png",
+     "sort_order": 1
+    },
+    {
+     "id": 92,
+     "product_id": 15,
+     "file_path": "/images/products/catalog/MICRO-EZ-BLANCO.png",
+     "sort_order": 2
+    },
+    {
+     "id": 93,
+     "product_id": 15,
+     "file_path": "/images/products/catalog/MICRO-EZ-NEGRO.png",
+     "sort_order": 3
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "internal_sku": "EZT-ACC-000004",
+   "product_name": "Mouse Gamer 16000 DPI EZTech",
+   "brand": "EZTech",
+   "model": "MG-16K",
+   "category": "Accesorios",
+   "sale_price": 24.99,
+   "regular_price": null,
+   "stock_quantity": 10,
+   "image_path": "/images/products/catalog/MOUSE-EZ-BLU.png",
+   "warranty_days": 180,
+   "description": "Mouse óptico gamer hasta 16000 DPI ajustable (7 niveles), 7 botones programables, iluminación RGB, sensor PixArt y patas de PTFE para deslizamiento suave.",
+   "color_options": "Azul, Rosa, Rojo, Verde",
+   "images": [
+    {
+     "id": 71,
+     "product_id": 9,
+     "file_path": "/images/products/catalog/MOUSE-EZ-BLU.png",
+     "sort_order": 0
+    },
+    {
+     "id": 72,
+     "product_id": 9,
+     "file_path": "/images/products/catalog/MOUSE-EZ-ROSA.png",
+     "sort_order": 1
+    },
+    {
+     "id": 73,
+     "product_id": 9,
+     "file_path": "/images/products/catalog/MOUSE-EZ-ROJO.png",
+     "sort_order": 2
+    },
+    {
+     "id": 74,
+     "product_id": 9,
+     "file_path": "/images/products/catalog/MOUSE-EZ-VERDE.png",
+     "sort_order": 3
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "internal_sku": "EZT-ACC-000008",
+   "product_name": "Mousepad XL RGB EZTech",
+   "brand": "EZTech",
+   "model": "MP-XL",
+   "category": "Accesorios",
+   "sale_price": 15.99,
+   "regular_price": null,
+   "stock_quantity": 10,
+   "image_path": "/images/products/catalog/MOUSEPAD-EZ-BLANCO.png",
+   "warranty_days": 90,
+   "description": "Alfombrilla extendida 80×30 cm con borde RGB de 14 modos, base antideslizante y superficie de tela optimizada para precisión. Cubre teclado y mouse.",
+   "color_options": "Blanco, Negro",
+   "images": [
+    {
+     "id": 85,
+     "product_id": 13,
+     "file_path": "/images/products/catalog/MOUSEPAD-EZ-BLANCO.png",
+     "sort_order": 0
+    },
+    {
+     "id": 86,
+     "product_id": 13,
+     "file_path": "/images/products/catalog/MOUSEPAD-EZ-NEGRO.png",
+     "sort_order": 1
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "internal_sku": "EZT-ACC-000003",
+   "product_name": "Teclado Mecánico RGB EZTech Pro",
+   "brand": "EZTech",
+   "model": "KB-RGB87",
+   "category": "Accesorios",
+   "sale_price": 39.99,
+   "regular_price": null,
+   "stock_quantity": 10,
+   "image_path": "/images/products/catalog/TECLADO-EZ-NEGRO.png",
+   "warranty_days": 180,
+   "description": "Teclado mecánico 87 teclas (TKL) con switches azules táctiles, retroiluminación RGB de 16.8M colores, anti-ghosting N-Key Rollover, cable USB trenzado desmontable y reposamuñecas. Ideal para gaming y oficina.",
+   "color_options": "Negro, Blanco, Rojo",
+   "images": [
+    {
+     "id": 68,
+     "product_id": 8,
+     "file_path": "/images/products/catalog/TECLADO-EZ-NEGRO.png",
+     "sort_order": 0
+    },
+    {
+     "id": 69,
+     "product_id": 8,
+     "file_path": "/images/products/catalog/TECLADO-EZ-BLANCO.png",
+     "sort_order": 1
+    },
+    {
+     "id": 70,
+     "product_id": 8,
+     "file_path": "/images/products/catalog/TECLADO-EZ-ROJO.png",
+     "sort_order": 2
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "internal_sku": "EZT-ACC-000006",
+   "product_name": "Webcam Full HD 1080p EZView",
+   "brand": "EZView",
+   "model": "WC-1080",
+   "category": "Accesorios",
+   "sale_price": 29.99,
+   "regular_price": null,
+   "stock_quantity": 10,
+   "image_path": "/images/products/catalog/WEBCAM-EZ-NEGRO.png",
+   "warranty_days": 365,
+   "description": "Cámara web Full HD 1080p a 30fps con enfoque automático, corrección de luz, micrófono estéreo integrado, tapa de privacidad y clip universal. Plug & play.",
+   "color_options": "Negro, Blanco",
+   "images": [
+    {
+     "id": 79,
+     "product_id": 11,
+     "file_path": "/images/products/catalog/WEBCAM-EZ-NEGRO.png",
+     "sort_order": 0
+    },
+    {
+     "id": 80,
+     "product_id": 11,
+     "file_path": "/images/products/catalog/WEBCAM-EZ-BLANCO.png",
+     "sort_order": 1
+    }
+   ]
+  }
+ ],
+ "servicios": [
+  {
+   "id": 24,
+   "service_name": "Ampliacion RAM",
+   "category": "Hardware",
+   "description": "Ampliacion RAM - servicio EZEMTECH",
+   "base_price": 69.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 26,
+   "service_name": "Cambio de bateria",
+   "category": "Hardware",
+   "description": "Cambio de bateria - servicio EZEMTECH",
+   "base_price": 89.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 25,
+   "service_name": "Cambio de pantalla",
+   "category": "Hardware",
+   "description": "Cambio de pantalla - servicio EZEMTECH",
+   "base_price": 120.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 27,
+   "service_name": "Configuracion de impresoras",
+   "category": "Redes",
+   "description": "Configuracion de impresoras - servicio EZEMTECH",
+   "base_price": 119.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 17,
+   "service_name": "Diagnostico completo",
+   "category": "Soporte",
+   "description": "Diagnostico completo - servicio EZEMTECH",
+   "base_price": 110.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 21,
+   "service_name": "Eliminacion de virus y malware",
+   "category": "Soporte",
+   "description": "Eliminacion de virus y malware - servicio EZEMTECH",
+   "base_price": 59.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 23,
+   "service_name": "Instalacion de SSD",
+   "category": "Hardware",
+   "description": "Instalacion de SSD - servicio EZEMTECH",
+   "base_price": 89.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 20,
+   "service_name": "Instalacion de sistema operativo",
+   "category": "Software",
+   "description": "Instalacion de sistema operativo - servicio EZEMTECH",
+   "base_price": 149.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 28,
+   "service_name": "Instalacion red de oficina",
+   "category": "Redes",
+   "description": "Instalacion red de oficina - servicio EZEMTECH",
+   "base_price": 199.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 22,
+   "service_name": "Limpieza interna",
+   "category": "Mantenimiento",
+   "description": "Limpieza interna - servicio EZEMTECH",
+   "base_price": 59.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 29,
+   "service_name": "Mantenimiento preventivo trimestral",
+   "category": "Mantenimiento",
+   "description": "Mantenimiento preventivo trimestral - servicio EZEMTECH",
+   "base_price": 99.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 30,
+   "service_name": "Recuperacion de archivos",
+   "category": "Datos",
+   "description": "Recuperacion de archivos - servicio EZEMTECH",
+   "base_price": 89.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 18,
+   "service_name": "Soporte remoto",
+   "category": "Soporte",
+   "description": "Soporte remoto - servicio EZEMTECH",
+   "base_price": 39.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  },
+  {
+   "id": 19,
+   "service_name": "Visita tecnica",
+   "category": "Soporte",
+   "description": "Visita tecnica - servicio EZEMTECH",
+   "base_price": 110.0,
+   "warranty_days": 0,
+   "channel": "visita",
+   "features": ""
+  }
+ ]
+}

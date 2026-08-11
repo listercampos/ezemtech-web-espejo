@@ -1,0 +1,51 @@
+{
+  "brand_name": "EZEMTECH LLC",
+  "tagline": "Soporte técnico para hogares y negocios",
+  "phone": "",
+  "whatsapp": "16468422766",
+  "email": "info@ezemtech.com",
+  "address": "New Jersey, USA",
+  "hero_title": "Cuando tu tecnología falla, tu día se detiene. Nosotros te ayudamos a volver a avanzar.",
+  "hero_subtitle": "Soporte técnico remoto y presencial, optimización de PC, eliminación de virus, instalación de Windows, impresoras y más.",
+  "about_text": "EZEMTECH LLC ofrece soporte técnico remoto y presencial para hogares y pequeños negocios en New Jersey.",
+  "services": [
+    {
+      "icon": "🛡️",
+      "title": "Eliminación de virus y malware",
+      "desc": "Limpieza y configuración de protección básica.",
+      "price": "Desde $59"
+    },
+    {
+      "icon": "⚡",
+      "title": "Optimización de PC",
+      "desc": "Tu computadora más rápida y estable.",
+      "price": "Desde $49"
+    },
+    {
+      "icon": "🖨️",
+      "title": "Impresoras y periféricos",
+      "desc": "Instalación y configuración.",
+      "price": "Desde $39"
+    }
+  ],
+  "policies": "Todos los derechos reservados. Los precios pueden variar según el diagnóstico.",
+  "carrusel": [],
+  "promos": [],
+  "videos_servicio": [],
+  "facebook": "",
+  "instagram": "",
+  "tiktok": "",
+  "youtube": "",
+  "x_twitter": "",
+  "diseno": {
+    "preset": "clasico",
+    "hero": "imagen",
+    "hero_video_url": "",
+    "columnas": 4,
+    "carrusel": true,
+    "carrusel_auto": true,
+    "carrusel_ms": 5000,
+    "hero_video_poster": ""
+  },
+  "updated_at": "2026-08-09T14:23:56"
+}
